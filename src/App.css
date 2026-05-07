@@ -1,0 +1,62 @@
+.app_wrap{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  background-color: aliceblue;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+h2{
+  color: #17212b;
+  margin-bottom: 30px;
+}
+
+.input_box{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 40px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.input_box input{
+  width: 150px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.input_box input:nth-child(3){
+  width: 75px;
+}
+
+.input_box input:nth-child(4){
+  width: 250px;
+}
+
+.input_box button{
+  padding: 10px 20px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.input_box button:hover{
+    background-color: #2a79d3;
+}
+
+.product_board{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 700px;
+}
